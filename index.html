@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <title>Zalinsky</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/reset.css">
@@ -21,201 +22,420 @@
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <title>Zalinsky</title>
-</head>
-<body>
     
+</head>
+
+<body>
+
 </body>
+
 </html>
 
 
-<!-- ==========================================================
-  ZALINSKY · Landing page v2 (mais seções, sem foto)
-  Cole em UM widget "HTML" do Elementor.
-  Antes de publicar, troque o WhatsApp (procure por 5500000000000).
-  ========================================================== -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;900&display=swap">
 <div class="landing-page" id="zalinsky-landing">
-<style>
 
-/* Header */
+    <header class="zk-header" id="zk-header">
+        <div class="zk-container zk-header__inner">
+            <a class="zk-brand" href="#inicio" aria-label="Zalinsky, início"><svg class="zk-logo" viewBox="0 0 200 200"
+                    aria-hidden="true">
+                    <path fill="#54FF00"
+                        d="M52 0H194Q200 0 200 6V148A52 52 0 0 1 148 200H6Q0 200 0 194V52A52 52 0 0 1 52 0Z" />
+                    <path fill="#080808" d="M52 52H148V80L97 120H148V148H52V120L103 80H52Z" />
+                </svg><span>Zalinsky</span></a>
+            <nav class="zk-nav" aria-label="Navegação principal">
+                <a href="#servicos" class="zk-js-scroll">Serviços</a><a href="#pratica" class="zk-js-scroll">Na
+                    prática</a><a href="#processo" class="zk-js-scroll">Processo</a><a href="#faq"
+                    class="zk-js-scroll">Dúvidas</a><a href="#contato" class="zk-js-scroll">Contato</a>
+            </nav>
+            <a class="zk-btn zk-btn--primary zk-btn--sm zk-header__cta zk-js-scroll" href="#contato">Peça seu
+                orçamento</a>
+            <button class="zk-menu-toggle" type="button" id="zk-menu-toggle" aria-expanded="false"
+                aria-controls="zk-mobile-menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+        </div>
+        <div class="zk-mobile-menu" id="zk-mobile-menu">
+            <a class="zk-mobile-link zk-js-scroll" href="#servicos">Serviços</a><a class="zk-mobile-link zk-js-scroll"
+                href="#pratica">Na prática</a><a class="zk-mobile-link zk-js-scroll" href="#processo">Processo</a><a
+                class="zk-mobile-link zk-js-scroll" href="#faq">Dúvidas</a>
+            <a class="zk-btn zk-btn--primary zk-js-scroll" href="#contato">Peça seu orçamento</a>
+        </div>
+    </header>
 
-/* Hero */
+    <div class="zk-main">
+        <section class="zk-section zk-hero" id="inicio">
+            <div class="zk-container zk-hero__grid">
+                <div>
+                    <p class="zk-badge zk-anim-in">Sites · Automação · IA aplicada</p>
+                    <h1 class="zk-h1 zk-anim-in zk-d1">Sites, automação e IA para o seu <span class="zk-hl">negócio
+                            crescer.</span></h1>
+                    <p class="zk-lead zk-anim-in zk-d2">Criamos sites e landing pages, automatizamos processos e
+                        aplicamos inteligência artificial no dia a dia da sua empresa.</p>
+                    <div class="zk-btn-row zk-anim-in zk-d3">
+                        <a class="zk-btn zk-btn--primary zk-btn--lg zk-js-scroll" href="#contato">Peça seu orçamento</a>
+                        <a class="zk-btn zk-btn--ghost zk-btn--lg zk-js-scroll" href="#servicos">Conheça as soluções</a>
+                    </div>
+                    <ul class="zk-checks zk-anim-in zk-d3">
+                        <li>Atendimento direto</li>
+                        <li>Feito sob medida</li>
+                        <li>Pensado para o celular</li>
+                    </ul>
+                </div>
+                <div class="zk-stage zk-anim-in zk-d2" aria-hidden="true">
+                    <div class="zk-win">
+                        <div class="zk-win__bar"><i></i><i></i><i></i><b></b></div>
+                        <div class="zk-win__body">
+                            <div class="zk-sk zk-sk--h"></div>
+                            <div class="zk-sk" style="width:90%"></div>
+                            <div class="zk-sk" style="width:64%"></div>
+                            <div class="zk-sk--btn zk-sk" style="margin-top:6px"></div>
+                            <div class="zk-cards3">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="zk-chip zk-chip--ai"><span>Olá! Como posso ajudar?</span><span>Quero um orçamento</span>
+                    </div>
+                    <div class="zk-chip zk-chip--flow">Formulário <em>→</em> CRM <em>→</em> WhatsApp</div>
+                </div>
+            </div>
+        </section>
 
-/* Cena do hero (somente HTML e CSS) */
+        <div class="zk-strip" aria-hidden="true">
+            <div class="zk-strip__track"><span>Sites</span><span>Landing
+                    pages</span><span>Automação</span><span>Integrações</span><span>IA
+                    aplicada</span><span>Sites</span><span>Landing
+                    pages</span><span>Automação</span><span>Integrações</span><span>IA
+                    aplicada</span><span>Sites</span><span>Landing
+                    pages</span><span>Automação</span><span>Integrações</span><span>IA
+                    aplicada</span><span>Sites</span><span>Landing
+                    pages</span><span>Automação</span><span>Integrações</span><span>IA aplicada</span></div>
+        </div>
 
-/* Faixa */
+        <section class="zk-section zk-light" id="servicos">
+            <div class="zk-container">
+                <header class="zk-head zk-reveal"><span class="zk-eyebrow">Serviços</span>
+                    <h2 class="zk-h2">Tecnologia para o seu <span class="zk-hl">negócio</span>.</h2>
+                    <p class="zk-lead">Três frentes para colocar sua empresa na internet, ganhar tempo e usar a
+                        inteligência artificial a seu favor.</p>
+                </header>
+                <div class="zk-grid-3">
+                    <article class="zk-scard zk-reveal">
+                        <div class="zk-scard__icon"><svg viewBox="0 0 24 24">
+                                <rect x="3" y="4" width="18" height="14" rx="2.5" />
+                                <path d="M3 9h18M8 21h8M12 18v3" />
+                            </svg></div>
+                        <h3 class="zk-h3">Sites e landing pages</h3>
+                        <p class="zk-text">Presença profissional na internet, com páginas rápidas e pensadas para gerar
+                            contatos.</p>
+                        <ul class="zk-list">
+                            <li>Sites institucionais</li>
+                            <li>Landing pages para campanhas</li>
+                            <li>Otimização para o Google e para o celular</li>
+                        </ul><a class="zk-more zk-js-scroll" href="#contato">Quero saber mais →</a>
+                    </article>
+                    <article class="zk-scard zk-reveal">
+                        <div class="zk-scard__icon"><svg viewBox="0 0 24 24">
+                                <circle cx="6" cy="6" r="2.5" />
+                                <circle cx="18" cy="6" r="2.5" />
+                                <circle cx="12" cy="18" r="2.5" />
+                                <path d="M8.5 6h7M7.2 8.2l3.6 7.6M16.8 8.2l-3.6 7.6" />
+                            </svg></div>
+                        <h3 class="zk-h3">Automação e integrações</h3>
+                        <p class="zk-text">Conectamos as ferramentas que você já usa e tiramos do caminho as tarefas
+                            repetitivas.</p>
+                        <ul class="zk-list">
+                            <li>Formulários ligados ao CRM ou à planilha</li>
+                            <li>Avisos e mensagens automáticas</li>
+                            <li>Menos trabalho manual no dia a dia</li>
+                        </ul><a class="zk-more zk-js-scroll" href="#contato">Quero saber mais →</a>
+                    </article>
+                    <article class="zk-scard zk-reveal">
+                        <div class="zk-scard__icon"><svg viewBox="0 0 24 24">
+                                <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" />
+                                <path d="M19 15.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" />
+                            </svg></div>
+                        <h3 class="zk-h3">IA aplicada</h3>
+                        <p class="zk-text">Inteligência artificial a serviço de tarefas reais do seu negócio, não como
+                            enfeite.</p>
+                        <ul class="zk-list">
+                            <li>Assistentes para o atendimento</li>
+                            <li>Apoio na organização de informações</li>
+                            <li>Ganho de tempo em rotinas internas</li>
+                        </ul><a class="zk-more zk-js-scroll" href="#contato">Quero saber mais →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-/* Serviços */
+        <section class="zk-section zk-deep" id="pratica">
+            <div class="zk-container">
+                <header class="zk-head zk-reveal"><span class="zk-eyebrow">Na prática</span>
+                    <h2 class="zk-h2">Como isso aparece no seu <span class="zk-hl">dia a dia</span>.</h2>
+                    <p class="zk-lead">Alguns exemplos do que a automação e a IA podem fazer pela sua empresa.</p>
+                </header>
+                <div class="zk-cases">
+                    <div class="zk-case zk-reveal"><span class="zk-case__n">01</span>
+                        <div class="zk-flow">
+                            <div class="zk-step-chip">O cliente preenche o formulário do site</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">Os dados vão para o seu CRM</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">Você recebe um aviso no WhatsApp</div>
+                        </div>
+                    </div>
+                    <div class="zk-case zk-reveal"><span class="zk-case__n">02</span>
+                        <div class="zk-flow">
+                            <div class="zk-step-chip">O cliente faz uma pergunta</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">A IA responde as dúvidas comuns</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">Os casos mais complexos vão para você</div>
+                        </div>
+                    </div>
+                    <div class="zk-case zk-reveal"><span class="zk-case__n">03</span>
+                        <div class="zk-flow">
+                            <div class="zk-step-chip">Uma venda é fechada</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">A proposta é gerada sozinha</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">O cliente recebe por e-mail</div>
+                        </div>
+                    </div>
+                    <div class="zk-case zk-reveal"><span class="zk-case__n">04</span>
+                        <div class="zk-flow">
+                            <div class="zk-step-chip">Chega um novo contato</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">Ele entra organizado na planilha</div><i class="zk-arrow"
+                                aria-hidden="true">↓</i>
+                            <div class="zk-step-chip">Você acompanha tudo em um só lugar</div>
+                        </div>
+                    </div>
+                </div>
+                <p class="zk-note">Exemplos ilustrativos. Cada solução é desenhada de acordo com o seu negócio.</p>
+            </div>
+        </section>
 
-/* Na prática */
+        <section class="zk-section zk-light" id="diferenciais">
+            <div class="zk-container">
+                <header class="zk-head zk-reveal"><span class="zk-eyebrow">Diferenciais</span>
+                    <h2 class="zk-h2">Cuidado em cada <span class="zk-hl">detalhe</span>.</h2>
+                    <p class="zk-lead">Do primeiro rascunho à última integração, velocidade, clareza e suporte fazem
+                        parte do projeto.</p>
+                </header>
+                <div class="zk-features">
+                    <div class="zk-feature zk-reveal">
+                        <div class="zk-feature__mark"></div>
+                        <h3 class="zk-h3">Sob medida</h3>
+                        <p class="zk-text">Nada de modelo genérico: cada projeto parte das necessidades reais do seu
+                            negócio.</p>
+                    </div>
+                    <div class="zk-feature zk-reveal">
+                        <div class="zk-feature__mark"></div>
+                        <h3 class="zk-h3">Velocidade</h3>
+                        <p class="zk-text">Código enxuto e otimizado para carregar rápido em qualquer conexão.</p>
+                    </div>
+                    <div class="zk-feature zk-reveal">
+                        <div class="zk-feature__mark"></div>
+                        <h3 class="zk-h3">Boas práticas de SEO</h3>
+                        <p class="zk-text">Estrutura e metadados pensados para o seu site ser encontrado no Google.</p>
+                    </div>
+                    <div class="zk-feature zk-reveal">
+                        <div class="zk-feature__mark"></div>
+                        <h3 class="zk-h3">Perfeito no celular</h3>
+                        <p class="zk-text">Experiência cuidada no celular, no tablet e no computador.</p>
+                    </div>
+                    <div class="zk-feature zk-reveal">
+                        <div class="zk-feature__mark"></div>
+                        <h3 class="zk-h3">Integrações</h3>
+                        <p class="zk-text">Conectamos o site a CRMs, planilhas, e-mail marketing e outras ferramentas.
+                        </p>
+                    </div>
+                    <div class="zk-feature zk-reveal">
+                        <div class="zk-feature__mark"></div>
+                        <h3 class="zk-h3">Atendimento direto</h3>
+                        <p class="zk-text">Você conversa com quem faz, antes, durante e depois da entrega.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-/* Diferenciais */
+        <section class="zk-section zk-dark" id="sobre">
+            <div class="zk-container zk-about">
+                <div class="zk-reveal">
+                    <span class="zk-eyebrow">Sobre a Zalinsky</span>
+                    <h2 class="zk-h2">Tecnologia simples, <span class="zk-hl">útil</span> e sem complicação.</h2>
+                    <p class="zk-lead" style="margin-bottom:0">A Zalinsky ajuda negócios a usar a tecnologia de forma
+                        prática. Começamos com sites e landing pages e avançamos para automação e inteligência
+                        artificial, sempre com o mesmo princípio: entender o seu negócio antes de construir qualquer
+                        coisa.</p>
+                </div>
+                <div class="zk-about__cards">
+                    <div class="zk-pr zk-reveal">
+                        <h3 class="zk-h3">Clareza</h3>
+                        <p class="zk-text">Explicamos tudo em linguagem simples, sem termos técnicos desnecessários.</p>
+                    </div>
+                    <div class="zk-pr zk-reveal">
+                        <h3 class="zk-h3">Simplicidade</h3>
+                        <p class="zk-text">Soluções enxutas, que resolvem o problema sem complicar a sua rotina.</p>
+                    </div>
+                    <div class="zk-pr zk-reveal">
+                        <h3 class="zk-h3">Parceria</h3>
+                        <p class="zk-text">Você conversa com quem faz, antes, durante e depois da entrega.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-/* Sobre */
+        <section class="zk-section zk-light" id="processo">
+            <div class="zk-container">
+                <header class="zk-head zk-reveal"><span class="zk-eyebrow">Processo</span>
+                    <h2 class="zk-h2">Do primeiro contato ao <span class="zk-hl">lançamento</span>.</h2>
+                    <p class="zk-lead">Quatro etapas claras, com você acompanhando cada entrega.</p>
+                </header>
+                <ol class="zk-timeline">
+                    <li class="zk-pstep zk-reveal"><span class="zk-pstep__num">1</span>
+                        <h3 class="zk-h3">Conversa</h3>
+                        <p class="zk-text">Entendemos o seu negócio, os seus objetivos e onde a tecnologia ajuda mais.
+                        </p>
+                    </li>
+                    <li class="zk-pstep zk-reveal"><span class="zk-pstep__num">2</span>
+                        <h3 class="zk-h3">Planejamento</h3>
+                        <p class="zk-text">Definimos o escopo, o cronograma e o que será entregue em cada etapa.</p>
+                    </li>
+                    <li class="zk-pstep zk-reveal"><span class="zk-pstep__num">3</span>
+                        <h3 class="zk-h3">Criação</h3>
+                        <p class="zk-text">Desenvolvemos em ciclos curtos, com revisões para você acompanhar.</p>
+                    </li>
+                    <li class="zk-pstep zk-reveal"><span class="zk-pstep__num">4</span>
+                        <h3 class="zk-h3">Lançamento</h3>
+                        <p class="zk-text">Colocamos no ar, testamos e seguimos com suporte e melhorias.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
 
-/* Processo */
+        <section class="zk-section zk-deep" id="publico">
+            <div class="zk-container">
+                <header class="zk-head zk-reveal"><span class="zk-eyebrow">Para quem é</span>
+                    <h2 class="zk-h2">Feito para quem quer <span class="zk-hl">crescer</span>.</h2>
+                </header>
+                <div class="zk-pills zk-reveal"><span class="zk-pill">Pequenos negócios</span><span
+                        class="zk-pill">Profissionais liberais</span><span class="zk-pill">Clínicas e
+                        consultórios</span><span class="zk-pill">Lojas e e-commerces</span><span
+                        class="zk-pill">Prestadores de serviço</span><span class="zk-pill">Quem está começando
+                        online</span><span class="zk-pill">Empresas que querem automatizar</span></div>
+            </div>
+        </section>
 
-/* Para quem */
+        <section class="zk-section zk-light" id="faq">
+            <div class="zk-container">
+                <header class="zk-head zk-reveal"><span class="zk-eyebrow">Dúvidas</span>
+                    <h2 class="zk-h2">Perguntas <span class="zk-hl">frequentes</span>.</h2>
+                </header>
+                <div class="zk-faqs">
+                    <details class="zk-faq zk-reveal">
+                        <summary>Quanto custa um site?</summary>
+                        <p class="zk-text">Depende do tamanho e do que ele precisa fazer. Depois de uma conversa,
+                            enviamos uma proposta com escopo, prazo e valor.</p>
+                    </details>
+                    <details class="zk-faq zk-reveal">
+                        <summary>Em quanto tempo fica pronto?</summary>
+                        <p class="zk-text">O prazo varia conforme o projeto e é combinado por escrito na proposta.</p>
+                    </details>
+                    <details class="zk-faq zk-reveal">
+                        <summary>Preciso entender de tecnologia?</summary>
+                        <p class="zk-text">Não. Explicamos tudo de forma simples e cuidamos de toda a parte técnica.</p>
+                    </details>
+                    <details class="zk-faq zk-reveal">
+                        <summary>Vocês acompanham depois do lançamento?</summary>
+                        <p class="zk-text">Sim. O suporte e as melhorias depois da entrega podem ser combinados na
+                            proposta.</p>
+                    </details>
+                    <details class="zk-faq zk-reveal">
+                        <summary>O que é automação e IA aplicada?</summary>
+                        <p class="zk-text">Automação conecta ferramentas e elimina tarefas repetitivas. IA aplicada usa
+                            inteligência artificial em tarefas como atendimento e organização de informações.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
 
-/* FAQ */
-
-/* CTA */
-
-/* Rodapé */
-
-/* Animações */
-
-/* Responsivo */
-
-</style>
-
-<header class="zk-header" id="zk-header">
- <div class="zk-container zk-header__inner">
-  <a class="zk-brand" href="#inicio" aria-label="Zalinsky, início"><svg class="zk-logo" viewBox="0 0 200 200" aria-hidden="true"><path fill="#54FF00" d="M52 0H194Q200 0 200 6V148A52 52 0 0 1 148 200H6Q0 200 0 194V52A52 52 0 0 1 52 0Z"/><path fill="#080808" d="M52 52H148V80L97 120H148V148H52V120L103 80H52Z"/></svg><span>Zalinsky</span></a>
-  <nav class="zk-nav" aria-label="Navegação principal">
-   <a href="#servicos" class="zk-js-scroll">Serviços</a><a href="#pratica" class="zk-js-scroll">Na prática</a><a href="#processo" class="zk-js-scroll">Processo</a><a href="#faq" class="zk-js-scroll">Dúvidas</a><a href="#contato" class="zk-js-scroll">Contato</a>
-  </nav>
-  <a class="zk-btn zk-btn--primary zk-btn--sm zk-header__cta zk-js-scroll" href="#contato">Peça seu orçamento</a>
-  <button class="zk-menu-toggle" type="button" id="zk-menu-toggle" aria-expanded="false" aria-controls="zk-mobile-menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
- </div>
- <div class="zk-mobile-menu" id="zk-mobile-menu">
-  <a class="zk-mobile-link zk-js-scroll" href="#servicos">Serviços</a><a class="zk-mobile-link zk-js-scroll" href="#pratica">Na prática</a><a class="zk-mobile-link zk-js-scroll" href="#processo">Processo</a><a class="zk-mobile-link zk-js-scroll" href="#faq">Dúvidas</a>
-  <a class="zk-btn zk-btn--primary zk-js-scroll" href="#contato">Peça seu orçamento</a>
- </div>
-</header>
-
-<div class="zk-main">
- <section class="zk-section zk-hero" id="inicio">
-  <div class="zk-container zk-hero__grid">
-   <div>
-    <p class="zk-badge zk-anim-in">Sites · Automação · IA aplicada</p>
-    <h1 class="zk-h1 zk-anim-in zk-d1">Sites, automação e IA para o seu <span class="zk-hl">negócio crescer.</span></h1>
-    <p class="zk-lead zk-anim-in zk-d2">Criamos sites e landing pages, automatizamos processos e aplicamos inteligência artificial no dia a dia da sua empresa.</p>
-    <div class="zk-btn-row zk-anim-in zk-d3">
-     <a class="zk-btn zk-btn--primary zk-btn--lg zk-js-scroll" href="#contato">Peça seu orçamento</a>
-     <a class="zk-btn zk-btn--ghost zk-btn--lg zk-js-scroll" href="#servicos">Conheça as soluções</a>
+        <section class="zk-ctasec" id="contato">
+            <div class="zk-container">
+                <div class="zk-cta zk-reveal">
+                    <svg class="zk-mark" viewBox="0 0 200 200" aria-hidden="true">
+                        <path fill="#080808"
+                            d="M52 0H194Q200 0 200 6V148A52 52 0 0 1 148 200H6Q0 200 0 194V52A52 52 0 0 1 52 0Z" />
+                        <path fill="#54FF00" d="M52 52H148V80L97 120H148V148H52V120L103 80H52Z" />
+                    </svg>
+                    <span class="zk-eyebrow" style="position:relative">Vamos conversar</span>
+                    <h2 class="zk-h2">Vamos automatizar e crescer o seu negócio?</h2>
+                    <p class="zk-lead">Conte o que você precisa e receba uma proposta clara, com escopo, prazo e
+                        investimento.</p>
+                    <!-- TROQUE 5500000000000 pelo seu WhatsApp (55 + DDD + número, só dígitos) -->
+                    <a class="zk-btn zk-btn--lg"
+                        href="https://wa.me/5500000000000?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Zalinsky%20e%20quero%20um%20or%C3%A7amento."
+                        target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+                </div>
+            </div>
+        </section>
     </div>
-    <ul class="zk-checks zk-anim-in zk-d3"><li>Atendimento direto</li><li>Feito sob medida</li><li>Pensado para o celular</li></ul>
-   </div>
-   <div class="zk-stage zk-anim-in zk-d2" aria-hidden="true">
-    <div class="zk-win">
-     <div class="zk-win__bar"><i></i><i></i><i></i><b></b></div>
-     <div class="zk-win__body"><div class="zk-sk zk-sk--h"></div><div class="zk-sk" style="width:90%"></div><div class="zk-sk" style="width:64%"></div><div class="zk-sk--btn zk-sk" style="margin-top:6px"></div><div class="zk-cards3"><div></div><div></div><div></div></div></div>
-    </div>
-    <div class="zk-chip zk-chip--ai"><span>Olá! Como posso ajudar?</span><span>Quero um orçamento</span></div>
-    <div class="zk-chip zk-chip--flow">Formulário <em>→</em> CRM <em>→</em> WhatsApp</div>
-   </div>
-  </div>
- </section>
 
- <div class="zk-strip" aria-hidden="true"><div class="zk-strip__track"><span>Sites</span><span>Landing pages</span><span>Automação</span><span>Integrações</span><span>IA aplicada</span><span>Sites</span><span>Landing pages</span><span>Automação</span><span>Integrações</span><span>IA aplicada</span><span>Sites</span><span>Landing pages</span><span>Automação</span><span>Integrações</span><span>IA aplicada</span><span>Sites</span><span>Landing pages</span><span>Automação</span><span>Integrações</span><span>IA aplicada</span></div></div>
+    <footer class="zk-footer">
+        <div class="zk-container">
+            <div class="zk-footer__top">
+                <div class="zk-footer__brand"><a class="zk-brand" href="#inicio" aria-label="Zalinsky, início"><svg
+                            class="zk-logo" viewBox="0 0 200 200" aria-hidden="true">
+                            <path fill="#54FF00"
+                                d="M52 0H194Q200 0 200 6V148A52 52 0 0 1 148 200H6Q0 200 0 194V52A52 52 0 0 1 52 0Z" />
+                            <path fill="#080808" d="M52 52H148V80L97 120H148V148H52V120L103 80H52Z" />
+                        </svg><span>Zalinsky</span></a>
+                    <p class="zk-footer__text">Tecnologia para negócios: sites, landing pages, automação de processos e
+                        IA aplicada.</p>
+                </div>
+                <div>
+                    <h4 class="zk-footer__title">Navegação</h4>
+                    <nav class="zk-footer__links" aria-label="Rodapé"><a href="#inicio"
+                            class="zk-js-scroll">Início</a><a href="#servicos" class="zk-js-scroll">Serviços</a><a
+                            href="#faq" class="zk-js-scroll">Dúvidas</a><a href="#contato"
+                            class="zk-js-scroll">Contato</a></nav>
+                </div>
+                <div>
+                    <h4 class="zk-footer__title">Redes sociais</h4>
+                    <nav class="zk-footer__links" aria-label="Redes sociais"><a
+                            href="https://www.instagram.com/zalinskybrasil" target="_blank"
+                            rel="noopener noreferrer">Instagram · @zalinskybrasil</a></nav>
+                </div>
+            </div>
+            <div class="zk-footer__bottom"><span>© 2026 Zalinsky. Todos os direitos reservados.</span><span>Sites,
+                    automação e IA aplicada.</span></div>
+        </div>
+    </footer>
 
- <section class="zk-section zk-light" id="servicos">
-  <div class="zk-container">
-   <header class="zk-head zk-reveal"><span class="zk-eyebrow">Serviços</span><h2 class="zk-h2">Tecnologia para o seu <span class="zk-hl">negócio</span>.</h2><p class="zk-lead">Três frentes para colocar sua empresa na internet, ganhar tempo e usar a inteligência artificial a seu favor.</p></header>
-   <div class="zk-grid-3"><article class="zk-scard zk-reveal"><div class="zk-scard__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 9h18M8 21h8M12 18v3"/></svg></div><h3 class="zk-h3">Sites e landing pages</h3><p class="zk-text">Presença profissional na internet, com páginas rápidas e pensadas para gerar contatos.</p><ul class="zk-list"><li>Sites institucionais</li><li>Landing pages para campanhas</li><li>Otimização para o Google e para o celular</li></ul><a class="zk-more zk-js-scroll" href="#contato">Quero saber mais →</a></article><article class="zk-scard zk-reveal"><div class="zk-scard__icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.2 8.2l3.6 7.6M16.8 8.2l-3.6 7.6"/></svg></div><h3 class="zk-h3">Automação e integrações</h3><p class="zk-text">Conectamos as ferramentas que você já usa e tiramos do caminho as tarefas repetitivas.</p><ul class="zk-list"><li>Formulários ligados ao CRM ou à planilha</li><li>Avisos e mensagens automáticas</li><li>Menos trabalho manual no dia a dia</li></ul><a class="zk-more zk-js-scroll" href="#contato">Quero saber mais →</a></article><article class="zk-scard zk-reveal"><div class="zk-scard__icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></div><h3 class="zk-h3">IA aplicada</h3><p class="zk-text">Inteligência artificial a serviço de tarefas reais do seu negócio, não como enfeite.</p><ul class="zk-list"><li>Assistentes para o atendimento</li><li>Apoio na organização de informações</li><li>Ganho de tempo em rotinas internas</li></ul><a class="zk-more zk-js-scroll" href="#contato">Quero saber mais →</a></article></div>
-  </div>
- </section>
-
- <section class="zk-section zk-deep" id="pratica">
-  <div class="zk-container">
-   <header class="zk-head zk-reveal"><span class="zk-eyebrow">Na prática</span><h2 class="zk-h2">Como isso aparece no seu <span class="zk-hl">dia a dia</span>.</h2><p class="zk-lead">Alguns exemplos do que a automação e a IA podem fazer pela sua empresa.</p></header>
-   <div class="zk-cases"><div class="zk-case zk-reveal"><span class="zk-case__n">01</span><div class="zk-flow"><div class="zk-step-chip">O cliente preenche o formulário do site</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">Os dados vão para o seu CRM</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">Você recebe um aviso no WhatsApp</div></div></div><div class="zk-case zk-reveal"><span class="zk-case__n">02</span><div class="zk-flow"><div class="zk-step-chip">O cliente faz uma pergunta</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">A IA responde as dúvidas comuns</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">Os casos mais complexos vão para você</div></div></div><div class="zk-case zk-reveal"><span class="zk-case__n">03</span><div class="zk-flow"><div class="zk-step-chip">Uma venda é fechada</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">A proposta é gerada sozinha</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">O cliente recebe por e-mail</div></div></div><div class="zk-case zk-reveal"><span class="zk-case__n">04</span><div class="zk-flow"><div class="zk-step-chip">Chega um novo contato</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">Ele entra organizado na planilha</div><i class="zk-arrow" aria-hidden="true">↓</i><div class="zk-step-chip">Você acompanha tudo em um só lugar</div></div></div></div>
-   <p class="zk-note">Exemplos ilustrativos. Cada solução é desenhada de acordo com o seu negócio.</p>
-  </div>
- </section>
-
- <section class="zk-section zk-light" id="diferenciais">
-  <div class="zk-container">
-   <header class="zk-head zk-reveal"><span class="zk-eyebrow">Diferenciais</span><h2 class="zk-h2">Cuidado em cada <span class="zk-hl">detalhe</span>.</h2><p class="zk-lead">Do primeiro rascunho à última integração, velocidade, clareza e suporte fazem parte do projeto.</p></header>
-   <div class="zk-features"><div class="zk-feature zk-reveal"><div class="zk-feature__mark"></div><h3 class="zk-h3">Sob medida</h3><p class="zk-text">Nada de modelo genérico: cada projeto parte das necessidades reais do seu negócio.</p></div><div class="zk-feature zk-reveal"><div class="zk-feature__mark"></div><h3 class="zk-h3">Velocidade</h3><p class="zk-text">Código enxuto e otimizado para carregar rápido em qualquer conexão.</p></div><div class="zk-feature zk-reveal"><div class="zk-feature__mark"></div><h3 class="zk-h3">Boas práticas de SEO</h3><p class="zk-text">Estrutura e metadados pensados para o seu site ser encontrado no Google.</p></div><div class="zk-feature zk-reveal"><div class="zk-feature__mark"></div><h3 class="zk-h3">Perfeito no celular</h3><p class="zk-text">Experiência cuidada no celular, no tablet e no computador.</p></div><div class="zk-feature zk-reveal"><div class="zk-feature__mark"></div><h3 class="zk-h3">Integrações</h3><p class="zk-text">Conectamos o site a CRMs, planilhas, e-mail marketing e outras ferramentas.</p></div><div class="zk-feature zk-reveal"><div class="zk-feature__mark"></div><h3 class="zk-h3">Atendimento direto</h3><p class="zk-text">Você conversa com quem faz, antes, durante e depois da entrega.</p></div></div>
-  </div>
- </section>
-
- <section class="zk-section zk-dark" id="sobre">
-  <div class="zk-container zk-about">
-   <div class="zk-reveal">
-    <span class="zk-eyebrow">Sobre a Zalinsky</span>
-    <h2 class="zk-h2">Tecnologia simples, <span class="zk-hl">útil</span> e sem complicação.</h2>
-    <p class="zk-lead" style="margin-bottom:0">A Zalinsky ajuda negócios a usar a tecnologia de forma prática. Começamos com sites e landing pages e avançamos para automação e inteligência artificial, sempre com o mesmo princípio: entender o seu negócio antes de construir qualquer coisa.</p>
-   </div>
-   <div class="zk-about__cards">
-    <div class="zk-pr zk-reveal"><h3 class="zk-h3">Clareza</h3><p class="zk-text">Explicamos tudo em linguagem simples, sem termos técnicos desnecessários.</p></div>
-    <div class="zk-pr zk-reveal"><h3 class="zk-h3">Simplicidade</h3><p class="zk-text">Soluções enxutas, que resolvem o problema sem complicar a sua rotina.</p></div>
-    <div class="zk-pr zk-reveal"><h3 class="zk-h3">Parceria</h3><p class="zk-text">Você conversa com quem faz, antes, durante e depois da entrega.</p></div>
-   </div>
-  </div>
- </section>
-
- <section class="zk-section zk-light" id="processo">
-  <div class="zk-container">
-   <header class="zk-head zk-reveal"><span class="zk-eyebrow">Processo</span><h2 class="zk-h2">Do primeiro contato ao <span class="zk-hl">lançamento</span>.</h2><p class="zk-lead">Quatro etapas claras, com você acompanhando cada entrega.</p></header>
-   <ol class="zk-timeline"><li class="zk-pstep zk-reveal"><span class="zk-pstep__num">1</span><h3 class="zk-h3">Conversa</h3><p class="zk-text">Entendemos o seu negócio, os seus objetivos e onde a tecnologia ajuda mais.</p></li><li class="zk-pstep zk-reveal"><span class="zk-pstep__num">2</span><h3 class="zk-h3">Planejamento</h3><p class="zk-text">Definimos o escopo, o cronograma e o que será entregue em cada etapa.</p></li><li class="zk-pstep zk-reveal"><span class="zk-pstep__num">3</span><h3 class="zk-h3">Criação</h3><p class="zk-text">Desenvolvemos em ciclos curtos, com revisões para você acompanhar.</p></li><li class="zk-pstep zk-reveal"><span class="zk-pstep__num">4</span><h3 class="zk-h3">Lançamento</h3><p class="zk-text">Colocamos no ar, testamos e seguimos com suporte e melhorias.</p></li></ol>
-  </div>
- </section>
-
- <section class="zk-section zk-deep" id="publico">
-  <div class="zk-container">
-   <header class="zk-head zk-reveal"><span class="zk-eyebrow">Para quem é</span><h2 class="zk-h2">Feito para quem quer <span class="zk-hl">crescer</span>.</h2></header>
-   <div class="zk-pills zk-reveal"><span class="zk-pill">Pequenos negócios</span><span class="zk-pill">Profissionais liberais</span><span class="zk-pill">Clínicas e consultórios</span><span class="zk-pill">Lojas e e-commerces</span><span class="zk-pill">Prestadores de serviço</span><span class="zk-pill">Quem está começando online</span><span class="zk-pill">Empresas que querem automatizar</span></div>
-  </div>
- </section>
-
- <section class="zk-section zk-light" id="faq">
-  <div class="zk-container">
-   <header class="zk-head zk-reveal"><span class="zk-eyebrow">Dúvidas</span><h2 class="zk-h2">Perguntas <span class="zk-hl">frequentes</span>.</h2></header>
-   <div class="zk-faqs"><details class="zk-faq zk-reveal"><summary>Quanto custa um site?</summary><p class="zk-text">Depende do tamanho e do que ele precisa fazer. Depois de uma conversa, enviamos uma proposta com escopo, prazo e valor.</p></details><details class="zk-faq zk-reveal"><summary>Em quanto tempo fica pronto?</summary><p class="zk-text">O prazo varia conforme o projeto e é combinado por escrito na proposta.</p></details><details class="zk-faq zk-reveal"><summary>Preciso entender de tecnologia?</summary><p class="zk-text">Não. Explicamos tudo de forma simples e cuidamos de toda a parte técnica.</p></details><details class="zk-faq zk-reveal"><summary>Vocês acompanham depois do lançamento?</summary><p class="zk-text">Sim. O suporte e as melhorias depois da entrega podem ser combinados na proposta.</p></details><details class="zk-faq zk-reveal"><summary>O que é automação e IA aplicada?</summary><p class="zk-text">Automação conecta ferramentas e elimina tarefas repetitivas. IA aplicada usa inteligência artificial em tarefas como atendimento e organização de informações.</p></details></div>
-  </div>
- </section>
-
- <section class="zk-ctasec" id="contato">
-  <div class="zk-container">
-   <div class="zk-cta zk-reveal">
-    <svg class="zk-mark" viewBox="0 0 200 200" aria-hidden="true"><path fill="#080808" d="M52 0H194Q200 0 200 6V148A52 52 0 0 1 148 200H6Q0 200 0 194V52A52 52 0 0 1 52 0Z"/><path fill="#54FF00" d="M52 52H148V80L97 120H148V148H52V120L103 80H52Z"/></svg>
-    <span class="zk-eyebrow" style="position:relative">Vamos conversar</span>
-    <h2 class="zk-h2">Vamos automatizar e crescer o seu negócio?</h2>
-    <p class="zk-lead">Conte o que você precisa e receba uma proposta clara, com escopo, prazo e investimento.</p>
-    <!-- TROQUE 5500000000000 pelo seu WhatsApp (55 + DDD + número, só dígitos) -->
-    <a class="zk-btn zk-btn--lg" href="https://wa.me/5500000000000?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Zalinsky%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
-   </div>
-  </div>
- </section>
-</div>
-
-<footer class="zk-footer">
- <div class="zk-container">
-  <div class="zk-footer__top">
-   <div class="zk-footer__brand"><a class="zk-brand" href="#inicio" aria-label="Zalinsky, início"><svg class="zk-logo" viewBox="0 0 200 200" aria-hidden="true"><path fill="#54FF00" d="M52 0H194Q200 0 200 6V148A52 52 0 0 1 148 200H6Q0 200 0 194V52A52 52 0 0 1 52 0Z"/><path fill="#080808" d="M52 52H148V80L97 120H148V148H52V120L103 80H52Z"/></svg><span>Zalinsky</span></a><p class="zk-footer__text">Tecnologia para negócios: sites, landing pages, automação de processos e IA aplicada.</p></div>
-   <div><h4 class="zk-footer__title">Navegação</h4><nav class="zk-footer__links" aria-label="Rodapé"><a href="#inicio" class="zk-js-scroll">Início</a><a href="#servicos" class="zk-js-scroll">Serviços</a><a href="#faq" class="zk-js-scroll">Dúvidas</a><a href="#contato" class="zk-js-scroll">Contato</a></nav></div>
-   <div><h4 class="zk-footer__title">Redes sociais</h4><nav class="zk-footer__links" aria-label="Redes sociais"><a href="https://www.instagram.com/zalinskybrasil" target="_blank" rel="noopener noreferrer">Instagram · @zalinskybrasil</a></nav></div>
-  </div>
-  <div class="zk-footer__bottom"><span>© 2026 Zalinsky. Todos os direitos reservados.</span><span>Sites, automação e IA aplicada.</span></div>
- </div>
-</footer>
-
-<script>
-(function(){
-  var root=document.getElementById('zalinsky-landing');
-  if(!root)return;
-  root.classList.add('is-js');
-  var header=root.querySelector('#zk-header'),toggle=root.querySelector('#zk-menu-toggle'),OFFSET=80;
-  function setMenu(open){header.classList.toggle('is-open',open);toggle.setAttribute('aria-expanded',open?'true':'false');toggle.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');}
-  toggle.addEventListener('click',function(){setMenu(!header.classList.contains('is-open'));});
-  root.addEventListener('click',function(e){
-    var link=e.target.closest('.zk-js-scroll');if(!link)return;
-    var id=link.getAttribute('href');if(!id||id.charAt(0)!=='#')return;
-    var target=root.querySelector(id);if(!target)return;
-    e.preventDefault();setMenu(false);
-    window.scrollTo({top:Math.max(0,target.getBoundingClientRect().top+window.pageYOffset-OFFSET),behavior:'smooth'});
-  });
-  function onScroll(){header.classList.toggle('is-scrolled',window.pageYOffset>16);}
-  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-  var items=root.querySelectorAll('.zk-reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-    items.forEach(function(el){io.observe(el);});
-  }else{items.forEach(function(el){el.classList.add('is-visible');});}
-})();
-</script>
+    <script>
+        (function () {
+            var root = document.getElementById('zalinsky-landing');
+            if (!root) return;
+            root.classList.add('is-js');
+            var header = root.querySelector('#zk-header'), toggle = root.querySelector('#zk-menu-toggle'), OFFSET = 80;
+            function setMenu(open) { header.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', open ? 'true' : 'false'); toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu'); }
+            toggle.addEventListener('click', function () { setMenu(!header.classList.contains('is-open')); });
+            root.addEventListener('click', function (e) {
+                var link = e.target.closest('.zk-js-scroll'); if (!link) return;
+                var id = link.getAttribute('href'); if (!id || id.charAt(0) !== '#') return;
+                var target = root.querySelector(id); if (!target) return;
+                e.preventDefault(); setMenu(false);
+                window.scrollTo({ top: Math.max(0, target.getBoundingClientRect().top + window.pageYOffset - OFFSET), behavior: 'smooth' });
+            });
+            function onScroll() { header.classList.toggle('is-scrolled', window.pageYOffset > 16); }
+            window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+            var items = root.querySelectorAll('.zk-reveal');
+            if ('IntersectionObserver' in window) {
+                var io = new IntersectionObserver(function (entries) { entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } }); }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+                items.forEach(function (el) { io.observe(el); });
+            } else { items.forEach(function (el) { el.classList.add('is-visible'); }); }
+        })();
+    </script>
 </div>
